@@ -82,9 +82,9 @@ The "Auto-install firmware" button on the guide page installs it with no Arduino
 | `TFT_SCLK` | 4 | 5 |
 | `TFT_BL` | 2 | 0 |
 
-> 라이브러리 최신 버전은 패널 종류를 고르는 설정이 있고 기본값이 1.30인치입니다. 1.69인치로 바꾸지 않으면 화면이 20픽셀 밀려 두 화면이 겹친 것처럼 보입니다. PDF 가이드에는 이 단계가 빠져 있으니 위 표를 따라 주세요.
+> 라이브러리 최신 버전은 패널 종류를 고르는 설정이 있고 기본값이 1.30인치입니다. 1.69인치로 바꾸지 않으면 화면이 20픽셀 밀려 두 화면이 겹친 것처럼 보입니다. 위 표대로 바꿔 주세요.
 >
-> Newer versions of the library select the panel type in `User_Setup.h` and default to the 1.30" panel. If you don't switch to 1.69", the picture shifts by 20 px and looks like two overlapping screens. The PDF guides predate this setting, so follow the table above.
+> Newer versions of the library select the panel type in `User_Setup.h` and default to the 1.30" panel. If you don't switch to 1.69", the picture shifts by 20 px and looks like two overlapping screens. Follow the table above.
 
 ---
 
